@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="PLACEHOLDER_GSC_VERIFICATION_CODE" />
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta name="bingbot" content="index, follow">
+    <title>Brevo Email Deliverability Fundamentals | Complete Guide 2026</title>
+    <meta name="description" content="Master Brevo email deliverability fundamentals. Learn SPF, DKIM, DMARC authentication, sender reputation, and inbox placement strategies for 2026.">
+    <link rel="canonical" href="PLACEHOLDER_CANONICAL_URL" />
+    <meta name="author" content="PLACEHOLDER_AUTHOR_NAME">
+    <meta property="og:title" content="Brevo Email Deliverability Fundamentals | Complete Guide 2026">
+    <meta property="og:description" content="Master Brevo email deliverability fundamentals. Learn authentication protocols, sender reputation, and inbox placement strategies.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="PLACEHOLDER_CANONICAL_URL">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Brevo Email Deliverability Fundamentals">
+    <meta name="twitter:description" content="Complete 2026 guide to Brevo email deliverability, authentication, and inbox placement.">
+    
+    <!-- Article Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Brevo Email Deliverability Fundamentals | Complete Guide 2026",
+        "description": "Master Brevo email deliverability fundamentals. Learn SPF, DKIM, DMARC authentication, sender reputation, and inbox placement strategies for 2026.",
+        "author": {
+            "@type": "Person",
+            "name": "PLACEHOLDER_AUTHOR_NAME"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "PLACEHOLDER_PUBLISHER_NAME"
+        },
+        "datePublished": "2026-01-15",
+        "dateModified": "PLACEHOLDER_MODIFIED_DATE",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "PLACEHOLDER_CANONICAL_URL"
+        }
+    }
+    </script>
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What Is a Good Email Deliverability Rate for Brevo?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A good email deliverability rate sits above 95%. Top performers hit 98% or higher. Brevo users typically see strong deliverability when authentication is properly configured and list hygiene practices are followed."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Does Brevo Offer Dedicated IP Addresses?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, Brevo offers dedicated IP addresses on higher-tier plans. New users start on shared IPs, which work fine for most senders. High-volume senders (100,000+ emails monthly) benefit from dedicated IPs for better reputation control."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How Do I Check My Sender Reputation in Brevo?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Brevo's dashboard shows key reputation indicators like bounce rates, spam complaints, and engagement metrics. External tools like Google Postmaster Tools, Sender Score, and MXToolbox provide additional insights into your domain and IP reputation."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Why Are My Brevo Emails Going to Spam?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Emails land in spam due to missing authentication (SPF, DKIM, DMARC), poor sender reputation, spam trigger words in content, low engagement rates, or purchased email lists. Fixing authentication issues resolves most spam folder problems."
+                }
+            }
+        ]
+    }
+    </script>
+
+    <!-- BreadcrumbList Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "PLACEHOLDER_HOME_URL"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Email Marketing",
+                "item": "PLACEHOLDER_CATEGORY_URL"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Brevo Email Deliverability",
+                "item": "PLACEHOLDER_CANONICAL_URL"
+            }
+        ]
+    }
+    </script>
+
+    <!-- HowTo Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "How to Set Up Email Authentication in Brevo",
+        "description": "Step-by-step guide to configure SPF, DKIM, and DMARC authentication for Brevo email deliverability.",
+        "step": [
+            {
+                "@type": "HowToStep",
+                "name": "Access Domain Settings",
+                "text": "Log into Brevo and navigate to Settings, then Senders & IP, then Domains"
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Add Your Domain",
+                "text": "Click Add a domain and enter your sending domain name"
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Copy DNS Records",
+                "text": "Brevo generates SPF and DKIM records. Copy these values for your DNS provider"
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Update DNS Settings",
+                "text": "Add the TXT records to your domain's DNS settings at your hosting provider"
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Verify Authentication",
+                "text": "Return to Brevo and click Verify. Green checkmarks confirm successful setup"
+            }
+        ]
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #1e293b;
+            background: linear-gradient(180deg, #f0f9ff 0%, #e0f2fe 50%, #f0f9ff 100%);
+        }
+
+        /* Skip to Main Content */
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #0284c7;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 0 0 8px 8px;
+            text-decoration: none;
+            font-weight: 600;
+            z-index: 1000;
+            transition: top 0.3s ease;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, #0369a1 0%, #0284c7 50%, #0ea5e9 100%);
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(3, 105, 161, 0.3);
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 700;
+            text-decoration: none;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo-icon {
+            font-size: 1.6rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            background: rgba(255,255,255,0.1);
+        }
+
+        nav ul li a:hover,
+        nav ul li a:focus {
+            background: rgba(255,255,255,0.25);
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #075985 0%, #0369a1 50%, #0284c7 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 2.4rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            font-weight: 800;
+        }
+
+        .hero-subtitle {
+            font-size: 1.15rem;
+            opacity: 0.95;
+            margin-bottom: 25px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-image {
+            width: 100%;
+            max-width: 700px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 16px;
+            margin-top: 30px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        .content-section {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.06);
+            border: 1px solid rgba(14, 165, 233, 0.1);
+        }
+
+        h2 {
+            color: #0369a1;
+            font-size: 1.75rem;
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid #bae6fd;
+            line-height: 1.3;
+        }
+
+        h3 {
+            color: #0284c7;
+            font-size: 1.25rem;
+            margin: 25px 0 15px 0;
+            font-weight: 700;
+        }
+
+        p {
+            margin-bottom: 18px;
+            font-size: 1.05rem;
+            color: #334155;
+        }
+
+        .intro-text {
+            font-size: 1.15rem;
+            line-height: 1.9;
+        }
+
+        strong {
+            color: #0369a1;
+            font-weight: 700;
+        }
+
+        /* Section Images */
+        .section-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin: 25px 0;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        /* Lists */
+        ul, ol {
+            margin: 20px 0;
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            font-size: 1.02rem;
+            color: #334155;
+        }
+
+        /* Styled Feature List */
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-list li {
+            padding: 14px 0 14px 40px;
+            position: relative;
+            border-bottom: 1px solid #e0f2fe;
+        }
+
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #0284c7;
+            font-weight: bold;
+            font-size: 1.3rem;
+            background: #e0f2fe;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+        }
+
+        /* Factor Cards */
+        .factor-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .factor-card {
+            background: linear-gradient(145deg, #f0f9ff, #e0f2fe);
+            border-radius: 12px;
+            padding: 25px;
+            border-top: 4px solid #0284c7;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .factor-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 35px rgba(2, 132, 199, 0.15);
+        }
+
+        .factor-card-icon {
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+
+        .factor-card h4 {
+            color: #0369a1;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .factor-card p {
+            font-size: 0.92rem;
+            margin-bottom: 0;
+            color: #475569;
+        }
+
+        /* Auth Protocol Cards */
+        .auth-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .auth-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            border: 2px solid #bae6fd;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .auth-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #0284c7, #0ea5e9);
+        }
+
+        .auth-card h4 {
+            color: #0369a1;
+            margin-bottom: 12px;
+            font-size: 1.15rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .auth-card p {
+            font-size: 0.95rem;
+            margin-bottom: 0;
+            color: #64748b;
+        }
+
+        .auth-badge {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            font-family: monospace;
+        }
+
+        /* Steps Container */
+        .steps-container {
+            background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+            border-radius: 12px;
+            padding: 30px;
+            margin: 25px 0;
+        }
+
+        .step {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 22px;
+            align-items: flex-start;
+        }
+
+        .step:last-child {
+            margin-bottom: 0;
+        }
+
+        .step-number {
+            background: linear-gradient(135deg, #0284c7, #0ea5e9);
+            color: white;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+            font-size: 1.1rem;
+        }
+
+        .step-content h4 {
+            color: #0369a1;
+            margin-bottom: 6px;
+            font-size: 1.05rem;
+        }
+
+        .step-content p {
+            margin: 0;
+            color: #475569;
+            font-size: 0.95rem;
+        }
+
+        /* Best Practices Grid */
+        .practices-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            margin: 25px 0;
+        }
+
+        .practice-item {
+            background: linear-gradient(145deg, #ffffff, #f0f9ff);
+            border-radius: 10px;
+            padding: 20px;
+            border-left: 4px solid #0ea5e9;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+        }
+
+        .practice-item h4 {
+            color: #0369a1;
+            font-size: 1rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .practice-item p {
+            font-size: 0.9rem;
+            margin: 0;
+            color: #64748b;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            background: linear-gradient(145deg, #f0f9ff, #e0f2fe);
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .faq-question {
+            background: linear-gradient(135deg, #0369a1, #0284c7);
+            color: white;
+            padding: 18px 25px;
+            font-weight: 600;
+            font-size: 1.05rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-question:after {
+            content: "▼";
+            font-size: 0.75rem;
+            opacity: 0.8;
+        }
+
+        .faq-answer {
+            padding: 25px;
+            border-top: 2px solid #bae6fd;
+        }
+
+        .faq-answer p {
+            margin-bottom: 12px;
+        }
+
+        .faq-answer p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Highlight Boxes */
+        .highlight-box {
+            background: linear-gradient(135deg, #fef3c7, #fde68a);
+            border-left: 5px solid #f59e0b;
+            padding: 25px;
+            border-radius: 0 12px 12px 0;
+            margin: 25px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            color: #92400e;
+            font-weight: 500;
+        }
+
+        .warning-box {
+            background: linear-gradient(135deg, #fee2e2, #fecaca);
+            border-left: 5px solid #ef4444;
+            padding: 25px;
+            border-radius: 0 12px 12px 0;
+            margin: 25px 0;
+        }
+
+        .warning-box h4 {
+            color: #b91c1c;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .warning-box p {
+            margin: 0;
+            color: #991b1b;
+        }
+
+        .success-box {
+            background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+            border-left: 5px solid #10b981;
+            padding: 25px;
+            border-radius: 0 12px 12px 0;
+            margin: 25px 0;
+        }
+
+        .success-box h4 {
+            color: #047857;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .success-box p {
+            margin: 0;
+            color: #065f46;
+        }
+
+        /* Stats Bar */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .stat-item {
+            background: linear-gradient(135deg, #0284c7, #0ea5e9);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            opacity: 0.9;
+        }
+
+        /* Links */
+        a {
+            color: #0284c7;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #0369a1;
+            text-decoration: underline;
+        }
+
+        .content-section a {
+            background: linear-gradient(transparent 60%, #bae6fd 60%);
+        }
+
+        /* Table of Contents */
+        .toc {
+            background: linear-gradient(145deg, #e0f2fe, #bae6fd);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .toc h3 {
+            color: #0369a1;
+            margin-bottom: 20px;
+            margin-top: 0;
+            font-size: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .toc ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .toc li {
+            margin-bottom: 10px;
+        }
+
+        .toc a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            background: white;
+            border-radius: 8px;
+            color: #0369a1;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .toc a:hover {
+            background: #0284c7;
+            color: white;
+            transform: translateX(5px);
+            text-decoration: none;
+        }
+
+        .toc-number {
+            background: #0284c7;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .toc a:hover .toc-number {
+            background: white;
+            color: #0284c7;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #0369a1 0%, #0284c7 50%, #0ea5e9 100%);
+            border-radius: 16px;
+            padding: 50px 40px;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'%3E%3Cpath d='M0 40L40 0H20L0 20M40 40V20L20 40'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .cta-section h2 {
+            color: white;
+            border: none;
+            font-size: 1.9rem;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .cta-section p {
+            color: rgba(255,255,255,0.95);
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #0369a1;
+            padding: 15px 40px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+            position: relative;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+            text-decoration: none;
+            background: #f0f9ff;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #0c4a6e 0%, #075985 50%, #0369a1 100%);
+            color: #bae6fd;
+            padding: 50px 20px 30px;
+            margin-top: 50px;
+        }
+
+        .footer-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .footer-section h4 {
+            color: white;
+            font-size: 1.15rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .footer-section p {
+            color: #7dd3fc;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: #7dd3fc;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-bottom {
+            max-width: 1100px;
+            margin: 40px auto 0;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255,255,255,0.15);
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            color: #7dd3fc;
+            font-size: 0.9rem;
+        }
+
+        .footer-bottom a {
+            color: #bae6fd;
+        }
+
+        .footer-bottom a:hover {
+            color: white;
+        }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, #0284c7, #0ea5e9);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            text-decoration: none;
+            box-shadow: 0 5px 20px rgba(2, 132, 199, 0.4);
+            transition: all 0.3s ease;
+            z-index: 99;
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(2, 132, 199, 0.5);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.7rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .hero-image {
+                height: 200px;
+            }
+
+            .content-section {
+                padding: 25px;
+            }
+
+            h2 {
+                font-size: 1.45rem;
+            }
+
+            nav ul {
+                justify-content: center;
+                margin-top: 10px;
+            }
+
+            nav ul li a {
+                padding: 6px 10px;
+                font-size: 0.75rem;
+            }
+
+            .logo {
+                width: 100%;
+                justify-content: center;
+                margin-bottom: 10px;
+            }
+
+            .nav-container {
+                flex-direction: column;
+            }
+
+            .section-image {
+                height: 180px;
+            }
+
+            .cta-section {
+                padding: 35px 25px;
+            }
+
+            .cta-section h2 {
+                font-size: 1.5rem;
+            }
+
+            .footer-content {
+                text-align: center;
+            }
+
+            .stats-bar {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 40px 15px;
+            }
+
+            .hero h1 {
+                font-size: 1.4rem;
+            }
+
+            main {
+                padding: 30px 15px;
+            }
+
+            .content-section {
+                padding: 20px;
+            }
+
+            .steps-container {
+                padding: 20px;
+            }
+
+            .step {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .factor-grid,
+            .auth-grid,
+            .practices-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-bar {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body id="top">
+
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#top" class="logo">
+                <span class="logo-icon">📬</span>
+                Deliverability Hub
+            </a>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="#what-is-deliverability">What Is Deliverability</a></li>
+                    <li><a href="#key-factors">Key Factors</a></li>
+                    <li><a href="#authentication">Authentication Setup</a></li>
+                    <li><a href="#best-practices">Best Practices</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-badge">📊 Technical Guide 2026</span>
+            <h1>Brevo Email Deliverability Fundamentals</h1>
+            <p class="hero-subtitle">Master authentication protocols, sender reputation, and inbox placement to make sure every email reaches your subscribers</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=800&q=80" alt="Email inbox showing successfully delivered marketing emails" class="hero-image">
+    </section>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Introduction -->
+        <section class="content-section">
+            <p class="intro-text">You hit send on your email campaign. Brevo shows "delivered." But here's the catch—your subscribers never see it. The emails land in spam folders, promotions tabs, or worse, they vanish entirely.</p>
+            
+            <p><strong>Brevo email deliverability refers to your emails' ability to reach subscribers' primary inboxes successfully.</strong> It goes beyond simple delivery. Your email might technically "deliver" to a server, but that doesn't mean it lands where people actually read their messages. Real deliverability means inbox placement—getting past spam filters, authentication checks, and reputation gates that stand between you and your audience.</p>
+            
+            <p>In this guide, you'll learn exactly how Brevo handles deliverability behind the scenes. We'll cover the factors that affect your sender reputation, walk through authentication setup step by step, and share proven strategies for 2026. By the end, you'll know how to fix deliverability problems and prevent them from happening again.</p>
+
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <span class="stat-number">21%</span>
+                    <span class="stat-label">Emails Never Reach Inbox</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">95%+</span>
+                    <span class="stat-label">Target Deliverability Rate</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">3x</span>
+                    <span class="stat-label">ROI With Good Deliverability</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Table of Contents -->
+        <div class="toc">
+            <h3>📑 What's Inside This Guide</h3>
+            <ul>
+                <li>
+                    <a href="#what-is-deliverability">
+                        <span class="toc-number">1</span>
+                        What Is Email Deliverability and Why Does It Matter?
+                    </a>
+                </li>
+                <li>
+                    <a href="#key-factors">
+                        <span class="toc-number">2</span>
+                        Key Factors That Affect Brevo Email Deliverability
+                    </a>
+                </li>
+                <li>
+                    <a href="#authentication">
+                        <span class="toc-number">3</span>
+                        How to Set Up Email Authentication in Brevo
+                    </a>
+                </li>
+                <li>
+                    <a href="#best-practices">
+                        <span class="toc-number">4</span>
+                        Best Practices for Improving Deliverability in 2026
+                    </a>
+                </li>
+                <li>
+                    <a href="#faq">
+                        <span class="toc-number">5</span>
+                        Frequently Asked Questions
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Section 1: What Is Email Deliverability -->
+        <section id="what-is-deliverability" class="content-section">
+            <h2>What Is Email Deliverability and Why Does It Matter?</h2>
+            
+            <img src="https://images.unsplash.com/photo-1557200134-90327ee9fafa?w=800&q=80" alt="Analytics dashboard showing email delivery metrics and statistics" class="section-image">
+            
+            <p><strong>Email deliverability measures the percentage of your emails that successfully land in subscribers' inboxes.</strong> It's different from delivery rate. Delivery rate just tells you whether an email reached the recipient's mail server. Deliverability tells you if it reached the inbox—where people actually read emails.</p>
+            
+            <p>Think about it this way. You send 1,000 emails through Brevo. The platform reports a 98% delivery rate—meaning 980 emails reached their destination servers. But what if 200 of those landed in spam? Your real inbox placement rate drops to around 78%. That's the number that actually matters.</p>
+            
+            <p>Why should you care? Because poor deliverability kills your marketing ROI. Every email that misses the inbox is a lost opportunity. Abandoned cart reminders, welcome sequences, promotional offers—none of them work if subscribers never see them. Research from Return Path shows that 21% of permission-based emails never reach the inbox globally.</p>
+            
+            <p>Brevo takes deliverability seriously. The platform maintains relationships with major inbox providers like Gmail, Outlook, and Yahoo. It monitors sender reputations across its network and removes bad actors quickly. Brevo also provides authentication tools, real-time analytics, and dedicated IP options for high-volume senders.</p>
+            
+            <div class="highlight-box">
+                <p><strong>💡 Quick Math:</strong> A business with 50,000 email subscribers and a 20% deliverability problem loses 10,000 potential touchpoints per campaign. With average email revenue of $0.10 per subscriber, that's $1,000 lost every time you hit send.</p>
+            </div>
+            
+            <p>The good news? Deliverability problems are fixable. Most issues come down to authentication, reputation, and list quality. We'll cover all three in the sections ahead.</p>
+        </section>
+
+        <!-- Section 2: Key Factors -->
+        <section id="key-factors" class="content-section">
+            <h2>Key Factors That Affect Brevo Email Deliverability</h2>
+            
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80" alt="Data visualization showing email marketing performance metrics" class="section-image">
+            
+            <p><strong>Five main factors determine whether your Brevo emails reach the inbox: sender reputation, authentication, content quality, list hygiene, and engagement metrics.</strong> Let's break down each one.</p>
+            
+            <div class="factor-grid">
+                <div class="factor-card">
+                    <div class="factor-card-icon">🏆</div>
+                    <h4>Sender Reputation</h4>
+                    <p>Your reputation score tells inbox providers how trustworthy you are. High scores get inbox placement. Low scores trigger spam filters.</p>
+                </div>
+                <div class="factor-card">
+                    <div class="factor-card-icon">🔐</div>
+                    <h4>Authentication</h4>
+                    <p>SPF, DKIM, and DMARC records prove you're authorized to send from your domain. Missing records raise red flags.</p>
+                </div>
+                <div class="factor-card">
+                    <div class="factor-card-icon">📝</div>
+                    <h4>Content Quality</h4>
+                    <p>Spam trigger words, broken links, and poor HTML coding can tank deliverability even with perfect authentication.</p>
+                </div>
+                <div class="factor-card">
+                    <div class="factor-card-icon">🧹</div>
+                    <h4>List Hygiene</h4>
+                    <p>Old, inactive, or purchased email lists generate bounces and spam complaints that hurt your sender score.</p>
+                </div>
+            </div>
+            
+            <h3>Sender Reputation Explained</h3>
+            
+            <p>Your sender reputation works like a credit score for email. Every send affects it. Gmail, Microsoft, and Yahoo track your sending patterns, complaint rates, and bounce rates. They share this data across their systems. High complaint rates (people marking you as spam) damage reputation fastest. Even 0.1% complaint rates raise concerns.</p>
+            
+            <p>Brevo helps protect reputation through its shared IP pools. The platform actively monitors for abuse and removes senders who violate policies. This keeps shared IP reputations clean for everyone using them.</p>
+            
+            <h3>Authentication Protocols</h3>
+            
+            <p>Three authentication protocols form the foundation of email deliverability: SPF verifies that Brevo's servers can send on your behalf. DKIM adds a digital signature proving emails haven't been tampered with. DMARC tells inbox providers what to do with emails that fail authentication checks.</p>
+            
+            <p>Without these records, inbox providers treat your emails with suspicion. Gmail specifically flags unauthenticated emails in 2026. Setting up all three takes about 30 minutes and makes a massive difference.</p>
+            
+            <h3>Engagement Signals</h3>
+            
+            <p>Inbox providers watch how subscribers interact with your emails. Opens, clicks, and replies signal that people want your messages. Deletes without reading, spam reports, and ignoring emails signal the opposite. Low engagement tells Gmail your emails aren't valuable—and they'll start routing them to spam. Just like engaging games such as <a href="PLACEHOLDER_AVATAR_WORLD_LINK">Avatar World</a> keep players coming back, engaging emails keep subscribers opening.</p>
+            
+            <div class="warning-box">
+                <h4>⚠️ Warning Signs to Watch</h4>
+                <p>Bounce rates above 2%, complaint rates above 0.1%, or sudden drops in open rates all indicate deliverability problems. Address these immediately before they escalate.</p>
+            </div>
+        </section>
+
+        <!-- Section 3: Authentication Setup -->
+        <section id="authentication" class="content-section">
+            <h2>How to Set Up Email Authentication in Brevo</h2>
+            
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80" alt="Server room representing email infrastructure and security" class="section-image">
+            
+            <p><strong>Setting up email authentication in Brevo requires adding DNS records for SPF, DKIM, and DMARC to your domain.</strong> Here's exactly how to do it.</p>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <span class="step-number">1</span>
+                    <div class="step-content">
+                        <h4>Access Domain Settings</h4>
+                        <p>Log into Brevo. Navigate to Settings → Senders & IP → Domains.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <span class="step-number">2</span>
+                    <div class="step-content">
+                        <h4>Add Your Domain</h4>
+                        <p>Click "Add a domain" and enter your sending domain (example.com).</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <span class="step-number">3</span>
+                    <div class="step-content">
+                        <h4>Copy DNS Records</h4>
+                        <p>Brevo generates SPF and DKIM records automatically. Copy these values.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <span class="step-number">4</span>
+                    <div class="step-content">
+                        <h4>Update DNS Settings</h4>
+                        <p>Add the TXT records to your domain's DNS at your hosting provider.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <span class="step-number">5</span>
+                    <div class="step-content">
+                        <h4>Verify Authentication</h4>
+                        <p>Return to Brevo and click Verify. Green checkmarks confirm success.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <h3>Understanding Each Protocol</h3>
+            
+            <div class="auth-grid">
+                <div class="auth-card">
+                    <h4><span class="auth-badge">SPF</span> Sender Policy Framework</h4>
+                    <p>Tells inbox providers which servers can send email for your domain. Brevo's SPF record lists their mail servers as authorized senders.</p>
+                </div>
+                <div class="auth-card">
+                    <h4><span class="auth-badge">DKIM</span> DomainKeys Identified Mail</h4>
+                    <p>Adds a cryptographic signature to every email. Receiving servers verify this signature to confirm the email wasn't modified in transit.</p>
+                </div>
+                <div class="auth-card">
+                    <h4><span class="auth-badge">DMARC</span> Domain Message Authentication</h4>
+                    <p>Instructs inbox providers on how to handle emails that fail SPF or DKIM checks. Options include none, quarantine, or reject.</p>
+                </div>
+            </div>
+            
+            <p>DNS changes typically propagate within 24-48 hours. During this time, you might see partial verification in Brevo. Don't worry—full verification usually completes within a day.</p>
+            
+            <div class="success-box">
+                <h4>✅ Pro Tip for 2026</h4>
+                <p>Start with a DMARC policy of "none" to monitor authentication without rejecting emails. After 2-4 weeks of clean reports, upgrade to "quarantine" and eventually "reject" for maximum protection.</p>
+            </div>
+            
+            <p>After setup, use free tools like MXToolbox or Mail Tester to verify everything works correctly. Send a test email and check the headers—you should see "PASS" next to SPF, DKIM, and DMARC.</p>
+        </section>
+
+        <!-- Section 4: Best Practices -->
+        <section id="best-practices" class="content-section">
+            <h2>Best Practices for Improving Brevo Deliverability in 2026</h2>
+            
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80" alt="Marketing team analyzing email campaign performance on multiple screens" class="section-image">
+            
+            <p><strong>Improving Brevo email deliverability requires consistent attention to IP warming, list cleaning, engagement optimization, and ongoing monitoring.</strong> Here are the strategies that work best in 2026.</p>
+            
+            <h3>IP Warming Strategy</h3>
+            
+            <p>If you're new to Brevo or switched to a dedicated IP, you need to warm it up. Inbox providers don't trust new IPs immediately. Start by sending small volumes—maybe 500 emails per day—to your most engaged subscribers. Increase volume by 20-30% each day until you reach normal sending levels. This process typically takes 2-4 weeks.</p>
+            
+            <p>Rushing IP warming is the fastest way to tank deliverability. Gmail and Microsoft will throttle or block emails from IPs that suddenly blast thousands of messages without history.</p>
+            
+            <h3>List Hygiene Practices</h3>
+            
+            <div class="practices-grid">
+                <div class="practice-item">
+                    <h4>🧹 Remove Inactive Subscribers</h4>
+                    <p>Subscribers who haven't opened in 6+ months hurt engagement rates. Segment and re-engage or remove them.</p>
+                </div>
+                <div class="practice-item">
+                    <h4>🚫 Never Buy Lists</h4>
+                    <p>Purchased lists contain spam traps and uninterested contacts. They destroy sender reputation fast.</p>
+                </div>
+                <div class="practice-item">
+                    <h4>✅ Use Double Opt-In</h4>
+                    <p>Confirmation emails verify real addresses and intent. This reduces bounces and spam complaints.</p>
+                </div>
+                <div class="practice-item">
+                    <h4>🔄 Regular Bounce Cleanup</h4>
+                    <p>Remove hard bounces immediately. Soft bounces after 3-5 consecutive failures.</p>
+                </div>
+            </div>
+            
+            <h3>Engagement Optimization</h3>
+            
+            <p>Send emails that people actually want to open. Personalize subject lines with subscriber names or past behavior. Segment your list so everyone gets relevant content. Test send times to find when your audience is most active.</p>
+            
+            <p>Watch your engagement metrics closely in Brevo's dashboard. Open rates below 15% and click rates below 2% suggest content problems. A/B test subject lines, preview text, and email content to find what resonates. Keep emails mobile-friendly—over 60% of opens happen on phones in 2026.</p>
+            
+            <h3>Monitoring Tools</h3>
+            
+            <p>Use Brevo's built-in analytics to track bounce rates, complaint rates, and engagement trends. Set up Google Postmaster Tools for Gmail-specific insights. Check Sender Score monthly to catch reputation issues early. These tools give you advance warning before deliverability problems become serious.</p>
+        </section>
+
+        <!-- Section 5: FAQ -->
+        <section id="faq" class="content-section faq-section">
+            <h2>Frequently Asked Questions About Brevo Email Deliverability</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">What Is a Good Email Deliverability Rate for Brevo?</div>
+                <div class="faq-answer">
+                    <p><strong>A good email deliverability rate sits above 95%.</strong> Top performers hit 98% or higher. Brevo users typically see strong deliverability when authentication is properly configured and list hygiene practices are followed.</p>
+                    <p>If you're below 90%, something needs attention. Check your authentication settings first, then review recent complaint rates and bounce rates. Even small improvements in these areas can push deliverability back into healthy territory.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Does Brevo Offer Dedicated IP Addresses?</div>
+                <div class="faq-answer">
+                    <p><strong>Yes, Brevo offers dedicated IP addresses on higher-tier plans.</strong> New users start on shared IPs, which work fine for most senders. High-volume senders (100,000+ emails monthly) benefit from dedicated IPs for better reputation control.</p>
+                    <p>Dedicated IPs give you full control over your sender reputation. However, they require proper IP warming and consistent sending volume. If you only send occasionally, shared IPs actually perform better.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">How Do I Check My Sender Reputation in Brevo?</div>
+                <div class="faq-answer">
+                    <p><strong>Brevo's dashboard shows key reputation indicators like bounce rates, spam complaints, and engagement metrics.</strong> These numbers directly reflect your sender health. High bounce rates or complaint rates signal reputation problems.</p>
+                    <p>External tools provide additional insights. Google Postmaster Tools shows how Gmail views your domain. Sender Score (by Validity) rates your IP from 0-100. MXToolbox checks if you're on any blacklists. Use all three for a complete picture.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Why Are My Brevo Emails Going to Spam?</div>
+                <div class="faq-answer">
+                    <p><strong>Emails land in spam due to missing authentication, poor sender reputation, spam trigger words, low engagement, or bad list quality.</strong> Authentication issues are the most common cause—and the easiest to fix.</p>
+                    <p>Check your SPF, DKIM, and DMARC records first. If authentication looks good, review your content for spam triggers. Words like "free," excessive caps, and too many exclamation points can trip filters. Finally, clean your list of inactive subscribers who never engage.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <h2>Ready to Fix Your Deliverability?</h2>
+            <p>Authentication is the foundation. Start there, then build good habits around list hygiene and engagement. Your emails will reach more inboxes—and your marketing will finally deliver results.</p>
+            <a href="#authentication" class="cta-button">Set Up Authentication Now →</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>📬 Deliverability Hub</h4>
+                <p>Your trusted source for email deliverability guides, authentication tutorials, and inbox placement strategies. Helping businesses reach their subscribers since 2020.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#what-is-deliverability">What Is Deliverability</a></li>
+                    <li><a href="#key-factors">Key Factors</a></li>
+                    <li><a href="#authentication">Authentication Setup</a></li>
+                    <li><a href="#best-practices">Best Practices 2026</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="#top">SPF Setup Guide</a></li>
+                    <li><a href="#top">DKIM Configuration</a></li>
+                    <li><a href="#top">DMARC Best Practices</a></li>
+                    <li><a href="#top">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Deliverability Hub. All rights reserved. | <a href="PLACEHOLDER_PRIVACY_POLICY_URL">Privacy Policy</a> | <a href="PLACEHOLDER_TERMS_URL">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+
+</body>
+</html>
